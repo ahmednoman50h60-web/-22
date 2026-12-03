@@ -1,0 +1,444 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#21182c">
+    <title>AHMED OS | Anime Life System</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="petals" aria-hidden="true">
+    <span>✿</span><span>✿</span><span>✧</span>
+    <span>✿</span><span>✿</span><span>✧</span>
+</div>
+
+<div class="app">
+
+    <aside class="sidebar">
+        <div class="brand">
+            <div class="brand-logo">A</div>
+            <div>
+                <h2>AHMED OS</h2>
+                <small>ANIME LIFE SYSTEM</small>
+            </div>
+        </div>
+
+        <div class="profile">
+            <div class="profile-avatar">あ</div>
+            <div>
+                <strong>أحمد</strong>
+                <small>بطل قصتك الخاصة ✨</small>
+            </div>
+        </div>
+
+        <p class="side-title">YOUR JOURNEY</p>
+
+        <nav>
+            <a href="#home" class="nav-link active">⌂ الرئيسية</a>
+            <a href="#study" class="nav-link">📖 المذاكرة</a>
+            <a href="#prayer" class="nav-link">☪️ الصلاة</a>
+            <a href="#schedule" class="nav-link">📅 الجدول</a>
+            <a href="#achievements" class="nav-link">🏆 إنجازاتي</a>
+        </nav>
+
+        <div class="quote-box">
+            <span>✿ DAILY MESSAGE</span>
+            <p>لا تنتظر أن تصبح مستعداً، ابدأ وستصبح أقوى.</p>
+        </div>
+
+        <div class="sidebar-bottom">
+            <span>YOUR STORY</span>
+            <strong>STARTS NOW.</strong>
+        </div>
+    </aside>
+
+    <main class="main">
+
+        <header class="topbar">
+            <div>
+                <p id="today" class="date"></p>
+                <h1>أهلاً يا أحمد <span>✿</span></h1>
+                <p class="subtitle">حلقة جديدة من رحلتك تبدأ الآن.</p>
+            </div>
+
+            <div class="level-box">
+                <span>PLAYER LEVEL</span>
+                <strong id="level">01</strong>
+            </div>
+        </header>
+
+        <!-- HOME -->
+
+        <section class="hero" id="home">
+            <div class="hero-background-decoration">桜</div>
+
+            <div class="hero-text">
+                <span class="eyebrow">✦ YOUR NEXT CHAPTER</span>
+
+                <h2>
+                    كن بطل قصتك.
+                    <span>ولا تستسلم في المنتصف!</span>
+                </h2>
+
+                <p>
+                    كل يوم فرصة جديدة لتقترب من حلمك.
+                    ابدأ الآن، حتى لو بخطوة صغيرة.
+                </p>
+
+                <div class="hero-buttons">
+                    <button class="primary-btn" onclick="goTo('study')">
+                        ابدأ المذاكرة ✦
+                    </button>
+                    <button class="secondary-btn" onclick="goTo('prayer')">
+                        صلاتي أولويتي ☪
+                    </button>
+                </div>
+
+                <div class="hero-quote">
+                    <span>✧</span>
+                    SMALL STEPS. BIG DREAMS.
+                </div>
+            </div>
+
+            <!-- Original anime illustration -->
+            <div class="anime-art">
+                <div class="art-circle"></div>
+
+                <svg viewBox="0 0 330 390" class="anime-boy"
+                     role="img" aria-label="رسم طالب أنمي يقرأ كتاباً">
+
+                    <defs>
+                        <linearGradient id="hairColor" x1="0" y1="0" x2="1" y2="1">
+                            <stop offset="0%" stop-color="#F0B8E6"/>
+                            <stop offset="100%" stop-color="#8754AC"/>
+                        </linearGradient>
+                        <linearGradient id="shirtColor" x1="0" y1="0" x2="1" y2="1">
+                            <stop offset="0%" stop-color="#9272D4"/>
+                            <stop offset="100%" stop-color="#40315E"/>
+                        </linearGradient>
+                    </defs>
+
+                    <!-- Hair behind -->
+                    <path d="M78 160 Q43 50 146 30 Q270 5 266 153
+                             L250 242 L82 243Z" fill="#49355E"/>
+
+                    <!-- Neck -->
+                    <path d="M130 198 L130 245 Q163 270 194 244
+                             L194 190Z" fill="#EAB9AC"/>
+
+                    <!-- Face -->
+                    <ellipse cx="162" cy="151" rx="78" ry="96"
+                             fill="#F5CDBE"/>
+
+                    <!-- Ears -->
+                    <ellipse cx="83" cy="160" rx="14" ry="24" fill="#EAB9AC"/>
+                    <ellipse cx="241" cy="160" rx="14" ry="24" fill="#EAB9AC"/>
+
+                    <!-- Hair front -->
+                    <path d="M83 151 Q62 37 164 33
+                             Q266 22 253 144
+                             Q235 118 214 104
+                             Q203 153 181 112
+                             Q166 153 146 109
+                             Q128 151 113 124
+                             Q106 164 91 181Z"
+                          fill="url(#hairColor)"/>
+
+                    <path d="M100 101 Q111 56 158 48
+                             Q130 78 129 112Z" fill="#FFD9F5"/>
+
+                    <path d="M164 39 Q216 32 236 85
+                             Q206 68 188 100Z" fill="#D9A4E8"/>
+
+                    <!-- Eyes -->
+                    <ellipse cx="132" cy="164" rx="14" ry="20" fill="#49355E"/>
+                    <ellipse cx="194" cy="164" rx="14" ry="20" fill="#49355E"/>
+                    <ellipse cx="136" cy="157" rx="5" ry="7" fill="#FFFFFF"/>
+                    <ellipse cx="198" cy="157" rx="5" ry="7" fill="#FFFFFF"/>
+
+                    <!-- Eyebrows -->
+                    <path d="M114 137 Q131 127 147 139"
+                          stroke="#754A77" stroke-width="4" fill="none"/>
+                    <path d="M180 139 Q195 127 213 137"
+                          stroke="#754A77" stroke-width="4" fill="none"/>
+
+                    <!-- Blush -->
+                    <ellipse cx="113" cy="188" rx="12" ry="6" fill="#F39EAE" opacity=".55"/>
+                    <ellipse cx="210" cy="188" rx="12" ry="6" fill="#F39EAE" opacity=".55"/>
+
+                    <!-- Mouth -->
+                    <path d="M150 207 Q163 216 177 207"
+                          stroke="#BA7481" stroke-width="3" fill="none"/>
+
+                    <!-- Uniform -->
+                    <path d="M49 390 Q48 285 119 251
+                             Q164 279 205 250
+                             Q282 290 286 390Z"
+                          fill="url(#shirtColor)"/>
+
+                    <path d="M122 249 L162 301 L205 250
+                             L184 390 L142 390Z"
+                          fill="#F8F0FF"/>
+
+                    <path d="M137 275 L164 301 L191 274 L181 330 L147 330Z"
+                          fill="#D38BC3"/>
+
+                    <!-- Book -->
+                    <path d="M65 322 Q107 301 156 334
+                             L156 390 Q107 355 65 378Z"
+                          fill="#F5C9DF"/>
+                    <path d="M156 334 Q202 300 258 321
+                             L258 378 Q204 354 156 390Z"
+                          fill="#E7B0D0"/>
+                    <path d="M156 334 L156 390" stroke="#9D659B" stroke-width="3"/>
+                    <path d="M81 339 Q112 332 140 351"
+                          stroke="#B87EA7" stroke-width="3" fill="none"/>
+                    <path d="M177 350 Q210 330 240 339"
+                          stroke="#B87EA7" stroke-width="3" fill="none"/>
+                </svg>
+
+                <div class="art-label">
+                    <strong>THE MAIN CHARACTER</strong>
+                    <small>STUDY • PRAY • GROW</small>
+                </div>
+
+                <span class="art-flower flower-one">✿</span>
+                <span class="art-flower flower-two">✧</span>
+                <span class="art-flower flower-three">✿</span>
+            </div>
+        </section>
+
+        <!-- STATISTICS -->
+
+        <section class="stats">
+            <div class="stat-card pink">
+                <span>✦</span>
+                <small>نقاط الخبرة XP</small>
+                <strong id="xp">0</strong>
+            </div>
+
+            <div class="stat-card purple">
+                <span>📚</span>
+                <small>المهام المكتملة</small>
+                <strong id="completed">0</strong>
+            </div>
+
+            <div class="stat-card blue">
+                <span>🎯</span>
+                <small>إنجاز اليوم</small>
+                <strong id="percentage">0%</strong>
+            </div>
+        </section>
+
+        <!-- STUDY -->
+
+        <section class="section" id="study">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">STUDY ARC</span>
+                    <h2>رحلة التفوق 📖</h2>
+                </div>
+                <span class="chapter">CHAPTER 01</span>
+            </div>
+
+            <div class="study-grid">
+
+                <div class="panel tasks-panel">
+                    <h3>⚔️ مهمات اليوم</h3>
+
+                    <div class="task-input">
+                        <input id="taskInput"
+                               placeholder="اكتب المهمة القادمة...">
+                        <button id="addTask">+</button>
+                    </div>
+
+                    <div id="taskList"></div>
+                    <p id="emptyTasks" class="empty">
+                        أضف أول مهمة وابدأ رحلتك!
+                    </p>
+                </div>
+
+                <div class="panel focus-panel">
+                    <span class="eyebrow">FOCUS MODE</span>
+                    <h3>منطقة التركيز</h3>
+
+                    <div class="timer-circle">
+                        <div>
+                            <strong id="timer">25:00</strong>
+                            <small>MINUTES</small>
+                        </div>
+                    </div>
+
+                    <div class="timer-buttons">
+                        <button id="startTimer" class="primary-btn">ابدأ</button>
+                        <button id="pauseTimer" class="secondary-btn">إيقاف</button>
+                        <button id="resetTimer" class="secondary-btn">إعادة</button>
+                    </div>
+
+                    <p id="timerStatus" class="small-note">
+                        اختر مهمتك وابدأ جلسة التركيز.
+                    </p>
+                </div>
+            </div>
+
+            <div class="panel mission-panel">
+                <h3>🎯 مهمتك الحالية</h3>
+
+                <div class="mission-inputs">
+                    <select id="studySubject">
+                        <option value="">اختار المادة</option>
+                        <option>الرياضيات</option>
+                        <option>الفلسفة</option>
+                        <option>التاريخ</option>
+                        <option>الإنجليزية</option>
+                        <option>الفرنسية</option>
+                        <option>العلوم المتكاملة</option>
+                        <option>البرمجة</option>
+                    </select>
+
+                    <input id="studyMission" placeholder="مثلاً: حل 10 مسائل">
+                </div>
+
+                <p id="missionStatus">حدد المادة والمهمة قبل البدء.</p>
+            </div>
+        </section>
+
+        <!-- PRAYER -->
+
+        <section class="section" id="prayer">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">FAITH & PEACE</span>
+                    <h2>صلاتي وراحتي ☪</h2>
+                </div>
+                <span class="chapter">CHAPTER 02</span>
+            </div>
+
+            <div class="panel prayer-panel">
+                <div class="prayer-header">
+                    <div>
+                        <h3>الصلوات الخمس</h3>
+                        <p>صلاتك أولويتك، وربنا يثبتك 🤍</p>
+                    </div>
+                    <strong id="prayerCount">0 / 5</strong>
+                </div>
+
+                <div class="prayer-list">
+                    <label><input class="prayer-check" type="checkbox" value="fajr"> 🌅 الفجر</label>
+                    <label><input class="prayer-check" type="checkbox" value="dhuhr"> ☀️ الظهر</label>
+                    <label><input class="prayer-check" type="checkbox" value="asr"> 🌤️ العصر</label>
+                    <label><input class="prayer-check" type="checkbox" value="maghrib"> 🌇 المغرب</label>
+                    <label><input class="prayer-check" type="checkbox" value="isha"> 🌙 العشاء</label>
+                </div>
+
+                <div class="progress-track">
+                    <div id="prayerProgress"></div>
+                </div>
+
+                <p id="prayerMessage">ابدأ بالمحافظة على صلاتك.</p>
+            </div>
+
+            <div class="panel timings-panel">
+                <div class="prayer-header">
+                    <div>
+                        <h3>🕌 مواقيت الصلاة</h3>
+                        <p id="prayerDate">المواقيت اليومية</p>
+                    </div>
+                    <span class="eyebrow">DAILY TIMINGS</span>
+                </div>
+
+                <div class="city-inputs">
+                    <input id="city" value="Cairo" placeholder="المدينة">
+                    <input id="country" value="Egypt" placeholder="الدولة">
+                    <button id="loadTimings">تحديث</button>
+                </div>
+
+                <div id="prayerTimes" class="prayer-times">
+                    جاري تحميل المواقيت...
+                </div>
+
+                <button id="enableNotifications" class="secondary-btn notification-btn">
+                    تفعيل تنبيهات الصلاة
+                </button>
+
+                <p class="small-note">
+                    قد تختلف المواقيت قليلاً عن توقيت المسجد المحلي.
+                </p>
+            </div>
+        </section>
+
+        <!-- SCHEDULE -->
+
+        <section class="section" id="schedule">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">YOUR TRAINING PLAN</span>
+                    <h2>جدولك الدراسي 📅</h2>
+                </div>
+                <span class="chapter">CHAPTER 03</span>
+            </div>
+
+            <div class="panel schedule-panel">
+                <div class="schedule-row"><strong>السبت</strong><span>🇫🇷 الفرنسية</span></div>
+                <div class="schedule-row"><strong>الأحد</strong><span>🌿 راحة</span></div>
+                <div class="schedule-row"><strong>الاثنين</strong><span>📚 الفلسفة والرياضيات</span></div>
+                <div class="schedule-row"><strong>الثلاثاء</strong><span>🇬🇧 الإنجليزية</span></div>
+                <div class="schedule-row"><strong>الأربعاء</strong><span>🌍 التاريخ</span></div>
+                <div class="schedule-row"><strong>الخميس</strong><span>🔬 العلوم المتكاملة</span></div>
+                <div class="schedule-row"><strong>الجمعة</strong><span>💻 البرمجة</span></div>
+            </div>
+        </section>
+
+        <!-- ACHIEVEMENTS -->
+
+        <section class="section" id="achievements">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">ACHIEVEMENT ARC</span>
+                    <h2>إنجازات البطل 🏆</h2>
+                </div>
+            </div>
+
+            <div class="achievement-grid">
+                <div class="achievement-card" id="badge1">
+                    <span>🌱</span>
+                    <strong>البداية</strong>
+                    <small>أكمل أول مهمة</small>
+                </div>
+
+                <div class="achievement-card" id="badge2">
+                    <span>🔥</span>
+                    <strong>المثابرة</strong>
+                    <small>أكمل 5 مهام</small>
+                </div>
+
+                <div class="achievement-card" id="badge3">
+                    <span>📖</span>
+                    <strong>المجتهد</strong>
+                    <small>أكمل جلسة تركيز</small>
+                </div>
+
+                <div class="achievement-card" id="badge4">
+                    <span>☪</span>
+                    <strong>المحافظة</strong>
+                    <small>سجل الصلوات الخمس</small>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            AHMED OS © 2026 — YOUR STORY IS JUST BEGINNING ✿
+        </footer>
+
+    </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
